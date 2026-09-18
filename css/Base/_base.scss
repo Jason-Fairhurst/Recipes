@@ -1,6 +1,6 @@
 /******* General *******/
 * {
-    font-family: 'Roboto';
+    font-family: Roboto, sans-serif;
     color: $font-color;
 }
 
@@ -77,4 +77,5 @@ input:hover {
     min-width: 320px;
     max-width: 1024px;
     margin: auto;
+    padding-bottom: 50px;
 }
