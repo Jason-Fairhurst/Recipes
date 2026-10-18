@@ -55,23 +55,23 @@
         "Beef_Burrito": {
             "ImageLocation": "./Images/Mains/beef-burritos.jpg",
             "Ingredients": [
-                "1 tsp each onion powder , dried oregano, salt",
-                "2 tsp each dried cumin powder , paprika",
+                "1 tsp each onion powder, dried oregano, salt",
+                "2 tsp each dried cumin powder, paprika",
                 "1/4 tsp black pepper",
-                "1/4 tsp cayenne pepper , or to taste (optional)",
+                "1/4 tsp cayenne pepper, or to taste (optional)",
                 "1/2 tbsp olive oil",
                 "2 garlic cloves",
-                "1/2 onion , finely chopped",
+                "1/2 onion, finely chopped",
                 "500g / 1 lb beef mince (ground beef)",
                 "2 tbsp tomato purée",
                 "3 tbsp water",
                 "6 – 8 large soft flour tortillas or round wraps (~25cm/10”)",
-                "3 cups cooked rice , warm not piping hot",
-                "3 cups iceberg lettuce or cabbage , finely sliced",
+                "3 cups cooked rice, warm not piping hot",
+                "3 cups iceberg lettuce or cabbage, finely sliced",
                 "1 cup corn",
                 "1 cup black beans",
                 "3 tomatoes, deseeded and diced",
-                "1/2 red onion , finely chopped",
+                "1/2 red onion, finely chopped",
                 "Finely chopped coriander / coriander (optional)",
                 "1 1/2 cups / 150g shredded cheese of choice (melting kind)"
             ],
@@ -210,7 +210,7 @@
                 "Kasuri methi (fenugreek leaves)"
             ],
             "Instructions": [
-                ""
+                "No instructions, just do whatever feels right."
             ]
         },
         "Chicken_Katsu_Curry": {
@@ -307,8 +307,8 @@
             "ImageLocation": "./Images/Mains/Chilli_Con_Carne.jpg",
             "Ingredients": [
                 "1 tbsp olive oil",
-                "3 garlic cloves , minced",
-                "1 onion , diced",
+                "3 garlic cloves, minced",
+                "1 onion, diced",
                 "1 red pepper",
                 "500g beef mince",
                 "3 tbsp tomato purée",
@@ -450,7 +450,7 @@
                 "4 tbsp olive oil",
                 "1 tsp salt",
                 "1/4 tsp black pepper",
-                "5 garlic cloves with skin on , smashed",
+                "5 garlic cloves with skin on, smashed",
                 "5 thyme sprigs or 3 rosemary sprigs",
                 "Finely chopped parsley or fresh thyme (optional)"
             ],
