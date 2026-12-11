@@ -6,7 +6,7 @@ let courseRecipesHTML = ``;
 initAppHome()
 
 function initAppHome() {
-    fetch(`Recipes.json`)
+    fetch(`../Recipes.json`)
         .then(response => response.json())
         .then(data => {
             listAllItems = data;
@@ -30,7 +30,7 @@ function addDataToHomeHTML() {
             let recipeItemImage = listAllItems[course][recipeItem].ImageLocation;
             
             courseRecipesHTML += `<li>
-                                    <a href="Recipes.html?CourseName=${course}&RecipeName=${recipeItem}" class="RecipeLink">
+                                    <a href="../Recipes/?CourseName=${course}&RecipeName=${recipeItem}" class="RecipeLink">
                                         <img src="${recipeItemImage}" alt="${recipeItemSpace}">
                                         ${recipeItemSpace}
                                     </a>

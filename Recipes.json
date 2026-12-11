@@ -1,7 +1,7 @@
 {
     "Starters": {
         "Chicken_and_Sweetcorn_Soup": {
-            "ImageLocation": "./Images/Starters/Chicken-and-Sweetcorn-Soup.webp",
+            "ImageLocation": "../Images/Starters/Chicken-and-Sweetcorn-Soup.webp",
             "Ingredients": [
                 "1 tbsp sesame oil",
                 "2 cloves garlic peeled and minced",
@@ -31,7 +31,7 @@
     },
     "Mains": {
         "Bacon_Pasta": {
-            "ImageLocation": "./Images/Mains/Bacon-Pasta.jpg",
+            "ImageLocation": "../Images/Mains/Bacon-Pasta.jpg",
             "Ingredients": [
                 "350g penne pasta",
                 "1 tbsp olive oil",
@@ -53,7 +53,7 @@
             ]
         },
         "Beef_Burrito": {
-            "ImageLocation": "./Images/Mains/beef-burritos.jpg",
+            "ImageLocation": "../Images/Mains/beef-burritos.jpg",
             "Ingredients": [
                 "1 tsp each onion powder, dried oregano, salt",
                 "2 tsp each dried cumin powder, paprika",
@@ -85,7 +85,7 @@
             ]
         },
         "Beef_Tacos": {
-            "ImageLocation": "./Images/Mains/beef_tacos.jpeg",
+            "ImageLocation": "../Images/Mains/beef_tacos.jpeg",
             "Ingredients": [
                 "500g ground beef",
                 "1 onion, chopped",
@@ -109,7 +109,7 @@
             ]
         },
         "Bolognese": {
-            "ImageLocation": "./Images/Mains/Spaghetti-Bolognese.webp",
+            "ImageLocation": "../Images/Mains/Spaghetti-Bolognese.webp",
             "Ingredients": [
                 "1 1/2 tbsp olive oil",
                 "2 garlic cloves, minced",
@@ -137,7 +137,7 @@
             ]
         },
         "Chicken_and_Chorizo_Risotto": {
-            "ImageLocation": "./Images/Mains/Chicken_and_Chorizo_Risotto.jpg",
+            "ImageLocation": "../Images/Mains/Chicken_and_Chorizo_Risotto.jpg",
             "Ingredients": [
                 "2 tbsp olive oil",
                 "1 Chorizo, chopped",
@@ -161,7 +161,7 @@
             ]
         },
         "Chicken_Chow_Mein": {
-            "ImageLocation": "./Images/Mains/Chicken-Chow-Mein.webp",
+            "ImageLocation": "../Images/Mains/Chicken-Chow-Mein.webp",
             "Ingredients": [
                 "450g chicken breast",
                 "3 tbsp oil",
@@ -187,7 +187,7 @@
             ]
         },
         "Chicken_Curry": {
-            "ImageLocation": "./Images/Mains/Chicken_Curry.jpg",
+            "ImageLocation": "../Images/Mains/Chicken_Curry.jpg",
             "Ingredients": [
                 "2 medium onions",
                 "8-10 tbsp vegetable oil",
@@ -214,7 +214,7 @@
             ]
         },
         "Chicken_Katsu_Curry": {
-            "ImageLocation": "./Images/Mains/Chicken_Katsu_Curry.jpg",
+            "ImageLocation": "../Images/Mains/Chicken_Katsu_Curry.jpg",
             "Ingredients": [
                 "2 chicken breasts",
                 "1 tsp garam masala",
@@ -252,7 +252,7 @@
             ]
         },
         "Chicken_Shawarma": {
-            "ImageLocation": "./Images/Mains/Chicken_Shawarma.webp",
+            "ImageLocation": "../Images/Mains/Chicken_Shawarma.webp",
             "Ingredients": [
                 "500g chicken thigh fillets, skinless and boneless",
                 "1 garlic clove",
@@ -280,7 +280,7 @@
             ]
         },
         "Chicken_Tikka": {
-            "ImageLocation": "./Images/Mains/Chicken_Tikka.webp",
+            "ImageLocation": "../Images/Mains/Chicken_Tikka.webp",
             "Ingredients": [
                 "500g chicken, cubed",
                 "1 tsp salt",
@@ -304,7 +304,7 @@
             ]
         },
         "Chilli_Con_Carne": {
-            "ImageLocation": "./Images/Mains/Chilli_Con_Carne.jpg",
+            "ImageLocation": "../Images/Mains/Chilli_Con_Carne.jpg",
             "Ingredients": [
                 "1 tbsp olive oil",
                 "3 garlic cloves, minced",
@@ -337,7 +337,7 @@
             ]
         },
         "Chilli_Dog": {
-            "ImageLocation": "./Images/Mains/Chilli_Dog.jpg",
+            "ImageLocation": "../Images/Mains/Chilli_Dog.jpg",
             "Ingredients": [
                 "8 slices of bacon",
                 "1 onion, chopped",
@@ -366,7 +366,7 @@
             ]
         },
         "Lasagne": {
-            "ImageLocation": "./Images/Mains/Lasagne.jpg",
+            "ImageLocation": "../Images/Mains/Lasagne.jpg",
             "Ingredients": [
                 "2 tbsp olive oil",
                 "900g/2lb beef mince",
@@ -398,7 +398,7 @@
     },
     "Sides": {
         "Egg_Fried_Rice": {
-            "ImageLocation": "./Images/Sides/egg-fried-rice.jpg",
+            "ImageLocation": "../Images/Sides/egg-fried-rice.jpg",
             "Ingredients": [
                 "250g simply cooked Jasmine Rice, cooled",
                 "1 tablespoon vegetable oil",
@@ -419,7 +419,7 @@
             ]
         },
         "Onion_Fried_Rice": {
-            "ImageLocation": "./Images/Sides/onion-fried-rice.webp",
+            "ImageLocation": "../Images/Sides/onion-fried-rice.webp",
             "Ingredients": [
                 "200 grams basmati rice, cooled",
                 "1 tsp ginger & garlic Paste",
@@ -444,7 +444,7 @@
             ]
         },
         "Roast_Baby_Potatoes": {
-            "ImageLocation": "./Images/Sides/baby-roast-potatoes.jpg",
+            "ImageLocation": "../Images/Sides/baby-roast-potatoes.jpg",
             "Ingredients": [
                 "1 kg/ 2 lb baby potatoes",
                 "4 tbsp olive oil",
@@ -465,7 +465,7 @@
     },
     "Dessert": {
         "Berry_Crumble_Cheesecake": {
-            "ImageLocation": "./Images/Desserts/Berry-crumble-cheesecake.jpg",
+            "ImageLocation": "../Images/Desserts/Berry-crumble-cheesecake.jpg",
             "Ingredients": [
                 "100g plain flour - Crumble topping",
                 "30g sugar - Crumble topping",
@@ -496,7 +496,7 @@
             ]
         },
         "Chocolate_Chip_Cookies": {
-            "ImageLocation": "./Images/Desserts/Chocolate-chip-cookies.jpg",
+            "ImageLocation": "../Images/Desserts/Chocolate-chip-cookies.jpg",
             "Ingredients": [
                 "280g self raising flour",
                 "1 and 1/2 tsp cornstarch",
@@ -519,7 +519,7 @@
             ]
         },
         "Lemon_Drizzle_Cake": {
-            "ImageLocation": "./Images/Desserts/Lemon_Drizzle_Cake.webp",
+            "ImageLocation": "../Images/Desserts/Lemon_Drizzle_Cake.webp",
             "Ingredients": [
                 "250g unsalted butter, plus extra for greasing tin",
                 "250g caster sugar",
@@ -539,7 +539,7 @@
             ]
         },
         "Mince_Pies": {
-            "ImageLocation": "./Images/Desserts/Mince-pie.jpg",
+            "ImageLocation": "../Images/Desserts/Mince-pie.jpg",
             "Ingredients": [
                 "600g mincemeat",
                 "2 satsumas segmented and finely chopped",
@@ -565,7 +565,7 @@
             ]
         },
         "Scones": {
-            "ImageLocation": "./Images/Desserts/Scones.jpg",
+            "ImageLocation": "../Images/Desserts/Scones.jpg",
             "Ingredients": [
                 "350g self-raising flour",
                 "1 tsp baking powder",
@@ -587,7 +587,7 @@
             ]
         },
         "Toblerone_Cheesecake": {
-            "ImageLocation": "./Images/Desserts/Toblerone-cheesecake.jpg",
+            "ImageLocation": "../Images/Desserts/Toblerone-cheesecake.jpg",
             "Ingredients": [
                 "200g Digestive Biscuits (Chocolate Digestives are best)",
                 "100g Butter",
@@ -606,7 +606,7 @@
             ]
         },
         "Victoria_Sponge_Cake": {
-            "ImageLocation": "./Images/Desserts/victoria-sponge.jpg",
+            "ImageLocation": "../Images/Desserts/victoria-sponge.jpg",
             "Ingredients": [
                 "250g butter, softened",
                 "300g self-raising flour",
@@ -635,7 +635,7 @@
     },
     "Miscellaneous": {
         "Taco_Seasoning": {
-            "ImageLocation": "./Images/Miscellaneous/Taco-Seasoning.jpg",
+            "ImageLocation": "../Images/Miscellaneous/Taco-Seasoning.jpg",
             "Ingredients": [
                 "1 tsp garlic powder",
                 "1 tsp onion powder",
@@ -653,7 +653,7 @@
             ]
         },
         "Pico_de_gallo": {
-            "ImageLocation": "./Images/Miscellaneous/Pico_de_gallo.jpg",
+            "ImageLocation": "../Images/Miscellaneous/Pico_de_gallo.jpg",
             "Ingredients": [
                 "1 cup finely chopped white onion (about 1 small onion)",
                 "1 medium jalapeño or serrano pepper, ribs and seeds removed, finely chopped (decrease or omit if sensitive to spice, or add another if you love heat)",

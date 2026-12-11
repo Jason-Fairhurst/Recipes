@@ -14,7 +14,7 @@ function initApp() {
     let course = URLparameters.get("CourseName");
     let recipe = URLparameters.get("RecipeName");
 
-    fetch(`Recipes.json`)
+    fetch(`../Recipes.json`)
         .then(response => response.json())
         .then(data => {
             listAllItems = data;
@@ -26,7 +26,7 @@ function initApp() {
             addDataToHTML(recipe);
             addDataToNavBar();
         })
-    .catch(error => location.replace("index.html"));
+    .catch(error => location.replace("../Home/"));
 }
 
 //Add recipe to page
@@ -89,7 +89,7 @@ function addDataToNavBar() {
         course = courseOptions[i];
         courseRecipesHTML = ``;
         for (var j = 0; j < Object.keys(listAllItems[course]).length; j++) {
-            courseRecipesHTML += `<a href="Recipes.html?CourseName=${course}&RecipeName=${Object.keys(listAllItems[course])[j]}">${Object.keys(listAllItems[course])[j].replaceAll("_", " ")}</a>`;
+            courseRecipesHTML += `<a href="./?CourseName=${course}&RecipeName=${Object.keys(listAllItems[course])[j]}">${Object.keys(listAllItems[course])[j].replaceAll("_", " ")}</a>`;
         };
         listProductNavHTML.innerHTML += `
         <button id="${course}DropDownButton">
