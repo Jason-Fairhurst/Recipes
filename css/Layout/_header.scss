@@ -3,6 +3,7 @@ header {
     min-width: 320px;
 
     .logo-banner {
+        position: relative;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -10,6 +11,11 @@ header {
         min-width: 286px;
         margin: auto;
         padding: 5px 0;
+
+        .dropDown {
+            position: absolute;
+            left: 0;
+        }
 
         .home-button {
             margin: auto;
